@@ -1,2 +1,2 @@
-![ROAM SE](https://github.com/netspaceengineer/roam-selenium/blob/main/icon.png |width=250)
+![ROAM SE](<img src='https://github.com/netspaceengineer/roam-selenium/blob/main/icon.png' width='250' height='250'/>)
 ROAM-Se(Reduced Open Automation Model-Selenium) is an open-source application that simplifies setup, creation and running of automation. It makes Selenium WYSIWYG with the use of Java Swing. It generates file in JSON(.json) format as it aims that the work product can be interpreted and converted to various platforms and tools.
