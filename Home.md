@@ -6,10 +6,10 @@ Welcome to the roam-selenium wiki!
 **About**
 ROAM-Se(Reduced Open Automation Model-Selenium) is an open-source application that simplifies setup, creation and running of automation. It makes Selenium WYSIWYG with the use of Java Swing. It generates file in JSON(.json) format as it aims that the work product can be interpreted and converted to various platforms and tools.
 
-Notes: Release version follows vMM.mm.ff format.
-MM - Major version. Uses Elements as Version name.
-mm - Minor releases. Uses Isotopes as Version name.
-ff - fixes done under the version.
+_### Notes: Release version follows vMM.mm.ff format._
+_### MM - Major version. Uses Elements as Version name._
+_### mm - Minor releases. Uses Isotopes as Version name._
+_### ff - fixes done under the version._
 
 **Roadmap**
 * Release H v1.0.0 (Protium) - (Latest)
